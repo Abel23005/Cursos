@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "784642519754",
+    "project_id": "mis-cursos-9482a",
+    "storage_bucket": "mis-cursos-9482a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784642519754:android:16fa39a44091f2db01fa33",
+        "android_client_info": {
+          "package_name": "com.example.miscursos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA42SfDqbGNBZFNI2eCXvJ-_9H0fEf4930"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
